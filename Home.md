@@ -1,0 +1,3 @@
+Welcome to the PHPfileRead wiki!
+
+リンク先のファイルをxhrで読み込んでリンクのtitleへdescriptonのcontentを表示させる。
